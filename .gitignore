@@ -1,0 +1,13 @@
+# Локальные служебные каталоги агентов
+.omo
+.agents
+
+# Сборка mdBook (book.toml: build-dir)
+book/
+
+# Артефакты dotnet от ручных запусков примеров
+bin/
+obj/
+
+# Артефакты macOS
+.DS_Store

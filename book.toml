@@ -1,0 +1,16 @@
+[book]
+title = "C# для разработчика на Go и C++"
+authors = ["Курс C#"]
+language = "ru"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "ayu"
+additional-js = ["mermaid.min.js", "mermaid-init.js"]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
